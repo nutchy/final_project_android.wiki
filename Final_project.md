@@ -10,11 +10,11 @@
 
 
 # API
-## 1. Facebook SDK
+### 1. Facebook SDK
 
 
 
-## 2. The Movie Database Api
+### 2. The Movie Database Api
 ```xml
    BASE_URL: "https://api.themoviedb.org/"
 ```
@@ -349,4 +349,5 @@ Parameter : {movie_id}
 }
 ```
 
-
+### 3. Firebase
+ใช้ Firebase สำหรับการเก็บข้อมูลอื่นๆเพิ่มเติมเช่น ข้อมูลการแสดงความคิดเห็น , การให้คะแนน , ข้อมูลผู้ใช้ที่ได้จาก Facebook, เก็บหนังที่ชื่นชอบของผู้ใช้งาน อีกทั้งยังเป็นส่วนช่วยในการ Authentication ในการเพิ่มข้อมูล/โหวตคะแนน
