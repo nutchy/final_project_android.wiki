@@ -352,6 +352,14 @@ Parameter : {movie_id}
   "vote_count": 4108
 }
 ```
+- แสดงรายการหนังแนะนำ
+```
+GET /movie/{movie_id}/recommendations
+
+https://api.themoviedb.org/3/movie/{movie_id}/recommendations?api_key=<< api_key >>
+
+Parameter : movid_id
+```
 
 ### 3. Firebase
 ใช้ Firebase สำหรับการเก็บข้อมูลอื่นๆเพิ่มเติมเช่น ข้อมูลการแสดงความคิดเห็น , การให้คะแนน , ข้อมูลผู้ใช้ที่ได้จาก Facebook, เก็บหนังที่ชื่นชอบของผู้ใช้งาน อีกทั้งยังเป็นส่วนช่วยในการ Authentication ในการเพิ่มข้อมูล/โหวตคะแนน
