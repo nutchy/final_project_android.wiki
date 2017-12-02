@@ -2,6 +2,8 @@
 _ชื่อเดิมก่อนหน้านี้ที่ส่งไปคือ MovieReview แต่ขอเปลี่ยนเป็น Cine ครับ_
 Cine : Application สำหรับติดตามข้อมูลภาพยนตร์
 
+
+[Release on Play Store](https://play.google.com/store/apps/details?id=me.nutchy.cine)
 # Feature
 - Login by Facebook Account
 - แสดงรายการหนังที่ดึงได้จาก API
