@@ -1,21 +1,71 @@
-# CINE 
-_ชื่อเดิมก่อนหน้านี้ที่ส่งไปคือ MovieReview แต่ขอเปลี่ยนเป็น Cine ครับ_
-Cine : Application สำหรับติดตามข้อมูลภาพยนตร์
+<h1 align="center"> Cine </h1> <br>
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=me.nutchy.cine">
+    <img alt="Cine" title="Cine" src="https://firebasestorage.googleapis.com/v0/b/cine-apps.appspot.com/o/cinelogo512.png?alt=media&token=b275de82-c5e1-4e99-8853-8a849810cf66" width="180">
+  </a>
+</p>
+
+<h4 align="center">An application for rating movies</h4>
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=me.nutchy.cine">
+    <img src="https://img.shields.io/badge/version-1.1-brightgreen.svg" alt="GitHub version" height="18"></a>
+  <a href="https://badge.fury.io/gh/nutchy%2Ffinal_project_android">
+    <img src="https://img.shields.io/badge/gradle-3.0.1-brightgreen.svg" alt="GitHub version" height="18"></a>
+  <a href="https://badge.fury.io/gh/nutchy%2Ffinal_project_android">
+    <img src="https://img.shields.io/badge/build-passing-brightgreen.svg" alt="GitHub version" height="18"></a>
+  <a href="https://badge.fury.io/gh/nutchy%2Ffinal_project_android">
+    <img src="https://img.shields.io/badge/status-release-brightgreen.svg" alt="GitHub version" height="18"></a>
+</p>
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=me.nutchy.cine">
+    <img alt="Get it on Google Play" title="Google Play" src="http://i.imgur.com/mtGRPuM.png" width="140">
+  </a>
+</p>
 
 
-[Release on Play Store](https://play.google.com/store/apps/details?id=me.nutchy.cine)
-# Feature
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+## Table of Contents
+- [Introduction](#introduction)
+- [Feature](#feature)
+- [User Interface](#user-interface)
+- [Constraints](#constraints)
+- [API](#api)
+- [Video](#video)
+- [APK Link](#apk)
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Introduction
+Cine แอปพลิเคชันสำหรับคนที่ชอบดูหนัง พัฒนามาเพื่อแสดงข้อมูลของหนังในแต่ละเรื่อง โดยเนื้อหาหลักที่แสดงได้อ้างอิงจากประเทศไทยเป็นหลัก คะแนนของหนังแต่ละเรื่องจะอยู่ในช่วง 1-10 (จำนวนเต็ม) โดยคะแนนที่ได้รับการโหวตจากผู้ใช้จะเก็บเป็นคะแนนของแอปโดยเฉพาะ (Cine Rate) และไม่ได้มีส่วนเกี่ยวข้องกับคะแนนของทาง imdb ที่ดึงมาอ้างอิงด้วย 
+
+## Feature
 - Login by Facebook Account
 - แสดงรายการหนังที่ดึงได้จาก API
-- ให้คะแนนหนังที่ชื่นชอบ
+- ให้คะแนนหนัง
 - แสดงความคิดเห็นในหนังเรื่องที่ต้องการ
-- เพิ่มหนังที่ชอบเป็นรายการโปรด"
+- แสดงรายการหนังที่ชอบทั้งหมด
+- เพิ่มหนังที่ชอบเป็นรายการโปรด
 
 
-# User Interface
+## User Interface
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=me.nutchy.cine">
+    <img alt="Home" title="1" src="https://firebasestorage.googleapis.com/v0/b/cine-apps.appspot.com/o/1-2%400%2C75x.png?alt=media&token=1d89229f-7895-4c96-bfab-ad881dae4307">
+  </a>
+  <br>
+  <a href="https://play.google.com/store/apps/details?id=me.nutchy.cine">
+    <img alt="Home" title="2" src="https://firebasestorage.googleapis.com/v0/b/cine-apps.appspot.com/o/2%400%2C75x.png?alt=media&token=0e45976c-29f2-43b4-994f-f923df36367e">
+  </a>
+</p>
 
+## Constraints
+ในส่วนของข้อจำกัดต่างๆหรือสิ่งที่แอปควรจะมีแต่ยังไม่มีในแอปพลิเคชันสามารถลิสได้ดังนี้
+- ตัวแอปยังแสดงเนื้อหาเป็นภาษาอังกฤษอยู่ ทั้งนี้ในส่วนของเนื้อหาภาษาไทยก็สามารถดึงได้แต่ด้วยตัว API เป็นของทางต่างประเทศ ทำให้ข้อมูลที่เป็นภาษาอังกฤษนั้นมีความครบถ้วนมากกว่า
+- ยังสลับภาษาไม่ได้ (EN/TH)
+- ยังไม่มี Role ของ Admin เพื่อที่จะสามารถลบข้อมูลบางส่วน เช่น คอมเมนท์ ได้โดยตรงจากตัวแอปพลิเคชัน
+- ส่วนของหมวดหมู่ที่แบ่งไว้ในหน้าแรก ยังไม่สามารถแสดงจำนวนหนังเพิ่มเติมได้ (Show more)
 
-# API
+## API
 ### 1. Facebook SDK
 
 
@@ -29,9 +79,9 @@ Cine : Application สำหรับติดตามข้อมูลภา�
 ```
 GET /movie/upcoming
 
-https://api.themoviedb.org/3/movie/upcoming?api_key=<< api_key >>
+https://api.themoviedb.org/3/movie/upcoming?api_key=<<api_key>>?region=<< Specify a ISO 3166-1 >>
 
-Parameter : -
+Parameter : api_key, region
 ```
 ``` json
 {
@@ -107,9 +157,9 @@ Parameter : -
 ```
 GET /movie/now_playing
 
-https://api.themoviedb.org/3/movie/now_playing?api_key=<< api_key >>
+https://api.themoviedb.org/3/movie/now_playing?api_key=<<api_key>>?region=<< Specify a ISO 3166-1 >>
 
-Parameter : 
+Parameter : api_key, region
 ```
 ``` json
 {
@@ -191,7 +241,7 @@ GET /movie/popular
 
 https://api.themoviedb.org/3/movie/popular?api_key=<< api_key >>
 
-Parameter : - 
+Parameter : api_key
 ```
 ``` json
 {
@@ -367,5 +417,7 @@ Parameter : movid_id
 ใช้ Firebase สำหรับการเก็บข้อมูลอื่นๆเพิ่มเติมเช่น ข้อมูลการแสดงความคิดเห็น , การให้คะแนน , ข้อมูลผู้ใช้ที่ได้จาก Facebook, เก็บหนังที่ชื่นชอบของผู้ใช้งาน อีกทั้งยังเป็นส่วนช่วยในการ Authentication ในการเพิ่มข้อมูล/โหวตคะแนน
 
 ## Video 
-ส่งภายในวันที่ 4
+[Cine App Promo](https://youtu.be/YS-3GlKaJyU)
 
+## APK
+[Google Drive](https://drive.google.com/file/d/1RVs7aVrVVzt_iBQ7TeOkASjLjNbH0bVc/view?usp=sharing)
